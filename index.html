@@ -1,0 +1,136 @@
+import React from 'react';
+import { BookOpen, AlertTriangle, Landmark, Calculator, RefreshCcw, ShieldCheck, Heart } from 'lucide-react';
+
+export default function App() {
+  return (
+    <div className="min-h-screen bg-slate-100 py-8 px-4 font-sans text-slate-800 flex justify-center items-start">
+      <div className="max-w-2xl w-full bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-200">
+        
+        {/* Header Section */}
+        <div className="bg-gradient-to-br from-indigo-900 to-blue-800 text-white p-8 text-center relative overflow-hidden">
+          <div className="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none" className="w-full h-full">
+              <polygon points="0,100 100,0 100,100" fill="currentColor" />
+            </svg>
+          </div>
+          <div className="relative z-10">
+            <span className="inline-block py-1 px-3 rounded-full bg-blue-700/50 border border-blue-400 text-blue-100 text-sm font-semibold tracking-wider mb-4">
+              새벽기도회 설교 요약
+            </span>
+            <h1 className="text-2xl md:text-3xl font-extrabold mb-3 leading-tight word-break-keep-all">
+              인간의 악한 음모를 덮으시는 <br className="hidden md:block"/>
+              <span className="text-yellow-400">하나님의 은혜</span>
+            </h1>
+            <div className="flex items-center justify-center gap-2 text-blue-200 mt-4 font-medium">
+              <BookOpen size={18} />
+              <p>본문: 요 11:47-57</p>
+            </div>
+          </div>
+        </div>
+
+        {/* Content Sections */}
+        <div className="p-6 md:p-8 space-y-8 bg-slate-50">
+          
+          {/* Section 1 */}
+          <div className="relative pl-6 md:pl-8 border-l-4 border-red-400">
+            <div className="absolute -left-4 top-0 bg-red-100 p-2 rounded-full border-4 border-white shadow-sm">
+              <AlertTriangle size={20} className="text-red-500" />
+            </div>
+            <h2 className="text-lg font-bold text-slate-900 mb-2">1. 생명의 기적이 낳은 아이러니</h2>
+            <ul className="space-y-2 text-slate-600 text-sm md:text-base leading-relaxed">
+              <li>• 죽은 나사로를 살리신 위대한 생명의 기적</li>
+              <li>• 종교 지도자들은 오히려 공회(산헤드린)를 소집하여 <span className="font-semibold text-red-600">예수 처형을 모의함</span></li>
+              <li>• 정의의 재판소가 가장 불의한 모의 장소로 전락</li>
+            </ul>
+          </div>
+
+          {/* Section 2 */}
+          <div className="relative pl-6 md:pl-8 border-l-4 border-orange-400">
+            <div className="absolute -left-4 top-0 bg-orange-100 p-2 rounded-full border-4 border-white shadow-sm">
+              <Landmark size={20} className="text-orange-600" />
+            </div>
+            <h2 className="text-lg font-bold text-slate-900 mb-2 flex flex-wrap items-center gap-2">
+              2. 나의 기득권을 지키려는 두려움
+              <span className="bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-md font-bold tracking-widest border border-orange-200">
+                τόπος (토포스)
+              </span>
+            </h2>
+            <p className="text-slate-600 text-sm md:text-base mb-3 leading-relaxed">
+              "로마인들이 와서 우리 땅(토포스)과 민족을 빼앗아 가리라"
+            </p>
+            <div className="bg-white p-4 rounded-xl border border-orange-100 shadow-sm">
+              <p className="text-sm text-slate-700 leading-relaxed">
+                <strong>[영적 적용]</strong><br/>
+                토포스는 그들의 권력 기반이자 기득권이었습니다. <br/>
+                예수님이 주인이 되시면 내가 누리던 <span className="text-orange-600 font-bold">재정, 시간, 권리(나의 토포스)</span>를 빼앗길까 봐 주님의 다스림을 거부하고 있지는 않습니까?
+              </p>
+            </div>
+          </div>
+
+          {/* Section 3 */}
+          <div className="relative pl-6 md:pl-8 border-l-4 border-slate-400">
+            <div className="absolute -left-4 top-0 bg-slate-200 p-2 rounded-full border-4 border-white shadow-sm">
+              <Calculator size={20} className="text-slate-600" />
+            </div>
+            <h2 className="text-lg font-bold text-slate-900 mb-2 flex flex-wrap items-center gap-2">
+              3. 가야바의 냉혹한 계산
+              <span className="bg-slate-200 text-slate-800 text-xs px-2 py-1 rounded-md font-bold tracking-widest border border-slate-300">
+                λογίζομαι (로기조마이)
+              </span>
+            </h2>
+            <p className="text-slate-600 text-sm md:text-base mb-2 leading-relaxed">
+              "한 사람이 백성을 위하여 죽는 것이 유익한 줄 <strong>생각(계산)</strong>하지 아니하는도다"
+            </p>
+            <ul className="space-y-1 text-slate-600 text-sm md:text-base">
+              <li>• 주판알을 튕기며 이기적인 이해득실만 계산하는 태도</li>
+              <li>• 구원자 앞에서도 정치적 계산기만 두드리는 영적 무지</li>
+            </ul>
+          </div>
+
+          {/* Section 4 */}
+          <div className="relative pl-6 md:pl-8 border-l-4 border-indigo-500">
+            <div className="absolute -left-4 top-0 bg-indigo-100 p-2 rounded-full border-4 border-white shadow-sm">
+              <RefreshCcw size={20} className="text-indigo-600" />
+            </div>
+            <h2 className="text-lg font-bold text-indigo-900 mb-2">4. 악한 음모도 선용하시는 하나님의 주권</h2>
+            <div className="bg-indigo-50 p-4 rounded-xl border border-indigo-100">
+              <p className="font-bold text-indigo-800 mb-2">✨ 최고의 아이러니, 위대한 은혜</p>
+              <p className="text-sm md:text-base text-indigo-900 leading-relaxed mb-3">
+                가야바는 자기 밥그릇을 지키려 사형 선고를 내렸지만, 하나님은 그 악한 입술을 사용하셔서 <strong>'예수님의 십자가 대속'</strong>을 정확히 예언하게 하셨습니다.
+              </p>
+              <div className="flex items-center gap-2 text-sm font-semibold text-indigo-700 bg-white p-3 rounded-lg shadow-sm">
+                <Heart size={16} className="text-pink-500" />
+                <span>유대 민족 + 이방인 = 십자가 안에서 하나의 가족!</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Section 5 (Conclusion) */}
+          <div className="mt-8">
+            <div className="bg-gradient-to-r from-teal-50 to-emerald-50 rounded-2xl p-6 border border-teal-100 shadow-sm">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="bg-teal-500 p-2 rounded-full text-white">
+                  <ShieldCheck size={24} />
+                </div>
+                <h2 className="text-xl font-bold text-teal-900">결론: 하나님의 섭리를 신뢰하십시오</h2>
+              </div>
+              <p className="text-teal-800 text-sm md:text-base leading-relaxed mb-4">
+                세상이 아무리 악한 주판알을 튕기며 음모를 꾸며도, 그것은 결국 하나님의 구원 계획을 완성하는 도구로 쓰임 받을 뿐입니다. 억울하고 답답한 순간 배후에도 <strong>합력하여 선을 이루시는 하나님의 섭리</strong>가 있습니다.
+              </p>
+              <div className="text-center bg-white py-3 px-4 rounded-xl border border-teal-200 text-teal-700 font-bold text-sm shadow-sm">
+                오늘 하루, 내 알량한 기득권(토포스)을 내려놓고,<br className="hidden md:block"/> 나를 위해 십자가를 지신 주님의 사랑을 신뢰합시다.
+              </div>
+            </div>
+          </div>
+
+        </div>
+        
+        {/* Footer */}
+        <div className="bg-slate-800 text-slate-400 text-center py-4 text-xs">
+          오늘도 주님의 주권 안에서 승리하는 하루 되시기를 축원합니다.
+        </div>
+
+      </div>
+    </div>
+  );
+}
